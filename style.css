@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+}
+
+header {
+  background: #111;
+  padding: 15px 30px;
+}
+
+#bo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #e50914;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #e50914;
+}
+
+.container {
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.movies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card p {
+  padding: 10px;
+  text-align: center;
+}
+
+.program {
+  margin-top: 40px;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.contact {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.contact button {
+  padding: 10px;
+  background: #e50914;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.contact button:hover {
+  background: #b00610;
+}
+
+.about {
+  margin-top: 40px;
+  background: #1c1c1c;
+  padding: 20px;
+  border-radius: 10px;
+}
